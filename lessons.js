@@ -1,4 +1,4 @@
-/* Lekcje, świat rezerwatu i testy behawioralne kursu „KapiPasta - Godot”.
+/* Lekcje, świat rezerwatu i testy behawioralne kursu „CappyPasta - Godot”.
    Test ocenia zachowanie kapibary w symulacji (cel, sygnał, trasa) albo wynik funkcji,
    a nie tekst kodu — każde działające rozwiązanie jest dobre. */
 (function (root) {
